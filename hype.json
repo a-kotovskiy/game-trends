@@ -3,6 +3,54 @@
     {
       "source": "rss",
       "kind": "Video",
+      "title": "Мне надоел мой Скин в Роблоксе :(",
+      "topic": "roblox",
+      "channel": "Holy Baam",
+      "author": "Holy Baam",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/7cvzZerjdiM",
+      "thumb": "https://img.youtube.com/vi/7cvzZerjdiM/mqdefault.jpg",
+      "published": "2026-12-10T15:00:26+00:00",
+      "hype_score": 5,
+      "related_videos": 134,
+      "channel_count": 10,
+      "has_games": true,
+      "game_count": 5,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
+      "title": "МАМА НЕ ВЕРИТ, ЧТО В МОЁМ ШКАФУ КТО-ТО ЖИВЁТ! 😱 РОБЛОКС",
+      "topic": "roblox",
+      "channel": "Holy Baam",
+      "author": "Holy Baam",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/6t7d-_pbZb4",
+      "thumb": "https://img.youtube.com/vi/6t7d-_pbZb4/mqdefault.jpg",
+      "published": "2026-12-10T12:00:18+00:00",
+      "hype_score": 5,
+      "related_videos": 134,
+      "channel_count": 10,
+      "has_games": true,
+      "game_count": 5,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
       "title": "ПОБРИЛСЯ за 1 ЛАЙК",
       "topic": "roblox",
       "channel": "Holy Baam",
@@ -59,60 +107,12 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 1,
+      "age_days": 2,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/dEEHxV52zjM",
       "thumb": "https://img.youtube.com/vi/dEEHxV52zjM/mqdefault.jpg",
       "published": "2026-12-08T15:00:31+00:00",
-      "hype_score": 5,
-      "related_videos": 134,
-      "channel_count": 10,
-      "has_games": true,
-      "game_count": 5,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "ЧТО БУДЕТ, ЕСЛИ РАЗОЗЛИТЬ МАМУ ГАЛЮ НА 100%? 😱 SCHOOLBOY RUNAWAY",
-      "topic": "roblox",
-      "channel": "Holy Baam",
-      "author": "Holy Baam",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/rePOjrnGV_w",
-      "thumb": "https://img.youtube.com/vi/rePOjrnGV_w/mqdefault.jpg",
-      "published": "2026-12-08T12:00:07+00:00",
-      "hype_score": 5,
-      "related_videos": 134,
-      "channel_count": 10,
-      "has_games": true,
-      "game_count": 5,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "КВИНКА Танцует под СВИНКУ ПЭПУ! (пранк над Квинкой)",
-      "topic": "roblox",
-      "channel": "Holy Baam",
-      "author": "Holy Baam",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 2,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/adQFoR_Ehtw",
-      "thumb": "https://img.youtube.com/vi/adQFoR_Ehtw/mqdefault.jpg",
-      "published": "2026-12-07T15:00:35+00:00",
       "hype_score": 5,
       "related_videos": 134,
       "channel_count": 10,
@@ -313,19 +313,36 @@
       "niche_free": false
     }
   ],
-  "google_trends": [],
+  "google_trends": [
+    {
+      "source": "google_trends",
+      "kind": "Trend",
+      "title": "jamey johnson cancels shows emergency",
+      "topic": "jamey johnson cancels shows emergency",
+      "channel": "Google Trends US",
+      "author": "Google Trends",
+      "views": 200,
+      "views_str": "200+",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 200,
+      "grade": "🔥",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "thumb": "",
+      "published": "сейчас",
+      "hype_score": 7,
+      "related_videos": 0,
+      "channel_count": 0,
+      "has_games": false,
+      "game_count": 0,
+      "niche_free": false,
+      "is_gaming": true
+    }
+  ],
   "hype_validated": [],
   "tiktok": [],
   "tg_signals": [
-    {
-      "source": "tg_signal",
-      "tg_channel": "memolodjiya",
-      "tg_post_url": "https://t.me/memolodjiya/2577",
-      "tg_text": "🦠Появился новый мем:«Лети, лети лепесточек» ❓Видели такое? 👍-Да👎-НН",
-      "topic": "Лети, лети лепесточек",
-      "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
-    },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
@@ -333,7 +350,7 @@
       "tg_text": "📹ОРИГИНАЛЬНЫЕ ШАБЛОНЫ ПО СЕГОДНЯШНЕМУ КОМБО-ОБЗОРУ:1️⃣ «ЕГО ЗОВУТ ФУ» Шаблон с мемом + ссылка на оригинальную серию: 🔴https://youtu.be/zkpWeRsDf3g?si=ICBIfg5kCz-nUN_R________________________2️⃣ «ПЕРЕПАЛАРНИС» ДВА ОНИГИНАЛЬНЫХ ШАБЛОНА: Один на русском языке, второй на не понятном+ссылки на двух автор",
       "topic": "ЕГО ЗОВУТ ФУ",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
@@ -342,7 +359,7 @@
       "tg_text": "☕️Доброе утро🤣 TikTok и YouTube, наверное, знают, что у меня мемный канал, поэтому и показывают такие цифры — «СИКС СЕВЕН»&#33; Ахахахахах&#33;💁‍♂️ Мем «67» плохо на меня влияет, хотя я сам этого не хочу. Стараюсь не думать об этом, но стоит мне увидеть на телефоне заряд 67%, как в голове сразу вспл",
       "topic": "СИКС СЕВЕН",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
@@ -351,16 +368,16 @@
       "tg_text": "🦠В Рунете вирусится мем:«Ушёл и по*уй, ушла эпоха»❓Видели такое? 👍-Да👎-Нет",
       "topic": "Ушёл и по*уй, ушла эпоха",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2593",
-      "tg_text": "🦠А еще в ТикТок и на Ютуб Шортс форсят мем:«Ты выпил мой сок»❓Хотели бы обзор на него?👍-Да👎-Нет 👍70👎18❤2😁1 622 views10:40",
+      "tg_text": "🦠А еще в ТикТок и на Ютуб Шортс форсят мем:«Ты выпил мой сок»❓Хотели бы обзор на него?👍-Да👎-Нет 👍82👎21❤2😁1 807 views10:40",
       "topic": "Ты выпил мой сок",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
@@ -369,7 +386,25 @@
       "tg_text": "🚦В TikTok началась вторая волна мемов про магазин: «Светофор»&#33;💁‍♂️Если во время первой волны пользователи активно шутили над самим магазином, то теперь в тренде появились ИИ-видео. С помощью нейросетей создают различные забавные ролики, посвящённые «Светофору».❓А вам попадались эти ИИ-мемы?👍-Да👎",
       "topic": "Светофор",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2596",
+      "tg_text": "🥚В TikTok завирусился мем:«Ээээ, отдай яйцо»&#33;💁‍♂️Пользователи активно распространяют ролики с этой фразой, создавая различные мемы, пародии и забавные переделки.❓А вам уже попадался этот мем?👍-Да👎-Нет",
+      "topic": "Ээээ, отдай яйцо",
+      "youtube_videos": [],
+      "detected_at": "2026-12-10 07:26"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2599",
+      "tg_text": "🦠В ТикТок форсят мем:«Собери Дрип до -50»❓Видели такое? 👍-Да👎-Нет",
+      "topic": "Собери Дрип до -50",
+      "youtube_videos": [],
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
@@ -378,7 +413,7 @@
       "tg_text": "Котенок в доспехах еле держится на ветру, но храбро сжимает меч - это новый мем о преодолении трудностейhttps://memepedia.ru/kotenok-s-mechom/ ❤44😁11😱5😢5 6.1K views11:57",
       "topic": "о преодолении трудностейhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
@@ -387,34 +422,34 @@
       "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.18K views09:35",
       "topic": "со снежным барсом",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.82K views07:57",
+      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.83K views07:57",
       "topic": "с Кодзимой новый",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 3.97K views06:31",
+      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 3.98K views06:31",
       "topic": "со спортивным костюмомhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁42❤11👍6🤬3😱2 1.73K views14:26",
+      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁42❤12👍6🤬3😱2 1.79K views14:26",
       "topic": "про банан пришел",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     },
     {
       "source": "tg_signal",
@@ -423,7 +458,7 @@
       "tg_text": "Дочь актера Робина Уилльямса написала в сторис эмоциональную реакцию на AI-слоп, прекрасно описав ~98% того, что я вижу, особенно за последнюю неделю.Пожалуйста, перестаньте присылать мне AI-видео с папой.Не надо думать, что я хочу это видеть или что «пойму» — нет, не хочу и не пойму. Если вы просто",
       "topic": "ну вроде похоже, пойдёт",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 00:27"
+      "detected_at": "2026-12-10 07:26"
     }
   ]
 }
