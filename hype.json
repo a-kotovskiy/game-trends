@@ -18,7 +18,7 @@
       "thumb": "https://img.youtube.com/vi/7cvzZerjdiM/mqdefault.jpg",
       "published": "2026-12-10T15:00:26+00:00",
       "hype_score": 5,
-      "related_videos": 134,
+      "related_videos": 135,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -42,7 +42,7 @@
       "thumb": "https://img.youtube.com/vi/6t7d-_pbZb4/mqdefault.jpg",
       "published": "2026-12-10T12:00:18+00:00",
       "hype_score": 5,
-      "related_videos": 134,
+      "related_videos": 135,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -66,7 +66,7 @@
       "thumb": "https://img.youtube.com/vi/4B8a3XAH5QM/mqdefault.jpg",
       "published": "2026-12-09T15:00:08+00:00",
       "hype_score": 5,
-      "related_videos": 134,
+      "related_videos": 135,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -90,7 +90,7 @@
       "thumb": "https://img.youtube.com/vi/xugnbo506wU/mqdefault.jpg",
       "published": "2026-12-09T12:00:08+00:00",
       "hype_score": 5,
-      "related_videos": 134,
+      "related_videos": 135,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -114,7 +114,7 @@
       "thumb": "https://img.youtube.com/vi/dEEHxV52zjM/mqdefault.jpg",
       "published": "2026-12-08T15:00:31+00:00",
       "hype_score": 5,
-      "related_videos": 134,
+      "related_videos": 135,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -131,7 +131,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 3,
+      "age_days": 4,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/Q4J24WBHY9I",
@@ -155,15 +155,15 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 3,
+      "age_days": 4,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/YzKPNpchfns",
       "thumb": "https://img.youtube.com/vi/YzKPNpchfns/mqdefault.jpg",
       "published": "2026-12-06T20:30:03+00:00",
       "hype_score": 2,
-      "related_videos": 5,
-      "channel_count": 4,
+      "related_videos": 4,
+      "channel_count": 3,
       "has_games": true,
       "game_count": 5,
       "niche_free": false
@@ -179,7 +179,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 10,
+      "age_days": 11,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/Pnow2ickFgU",
@@ -203,12 +203,36 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 6,
+      "age_days": 7,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/imQmbbcIrRg",
       "thumb": "https://img.youtube.com/vi/imQmbbcIrRg/mqdefault.jpg",
       "published": "2026-12-03T20:00:06+00:00",
+      "hype_score": 1,
+      "related_videos": 1,
+      "channel_count": 1,
+      "has_games": false,
+      "game_count": 0,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
+      "title": "TROLLING With Admin Commands in Snipe For Dinos",
+      "topic": "gaming",
+      "channel": "SSundee",
+      "author": "SSundee",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/I55ocYoldSM",
+      "thumb": "https://img.youtube.com/vi/I55ocYoldSM/mqdefault.jpg",
+      "published": "2026-12-11T00:00:27+00:00",
       "hype_score": 1,
       "related_videos": 1,
       "channel_count": 1,
@@ -251,7 +275,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 2,
+      "age_days": 3,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/QK9igZZ5kpk",
@@ -267,31 +291,7 @@
     {
       "source": "rss",
       "kind": "Video",
-      "title": "SURVIVE YOUR IDEAS",
-      "topic": "gaming",
-      "channel": "SSundee",
-      "author": "SSundee",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 14,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/NwbtDpo-PyA",
-      "thumb": "https://img.youtube.com/vi/NwbtDpo-PyA/mqdefault.jpg",
-      "published": "2026-11-25T20:00:32+00:00",
-      "hype_score": 1,
-      "related_videos": 1,
-      "channel_count": 1,
-      "has_games": false,
-      "game_count": 0,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "A SHARK GIRL Crashes an ALL BOYS Block!",
+      "title": "SAVE My BABY or SAVE My CRUSH?!",
       "topic": "gaming",
       "channel": "Aphmau",
       "author": "Aphmau",
@@ -302,9 +302,9 @@
       "age_days": 1,
       "vpd": 0,
       "grade": "📡",
-      "url": "https://youtu.be/bHDS_nRdbdk",
-      "thumb": "https://img.youtube.com/vi/bHDS_nRdbdk/mqdefault.jpg",
-      "published": "2026-12-09T23:46:08+00:00",
+      "url": "https://youtu.be/Fs1q8gM7NM8",
+      "thumb": "https://img.youtube.com/vi/Fs1q8gM7NM8/mqdefault.jpg",
+      "published": "2026-12-10T22:49:55+00:00",
       "hype_score": 1,
       "related_videos": 1,
       "channel_count": 1,
@@ -313,33 +313,7 @@
       "niche_free": false
     }
   ],
-  "google_trends": [
-    {
-      "source": "google_trends",
-      "kind": "Trend",
-      "title": "jamey johnson cancels shows emergency",
-      "topic": "jamey johnson cancels shows emergency",
-      "channel": "Google Trends US",
-      "author": "Google Trends",
-      "views": 200,
-      "views_str": "200+",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 200,
-      "grade": "🔥",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "thumb": "",
-      "published": "сейчас",
-      "hype_score": 7,
-      "related_videos": 0,
-      "channel_count": 0,
-      "has_games": false,
-      "game_count": 0,
-      "niche_free": false,
-      "is_gaming": true
-    }
-  ],
+  "google_trends": [],
   "hype_validated": [],
   "tiktok": [],
   "tg_signals": [
@@ -350,7 +324,7 @@
       "tg_text": "📹ОРИГИНАЛЬНЫЕ ШАБЛОНЫ ПО СЕГОДНЯШНЕМУ КОМБО-ОБЗОРУ:1️⃣ «ЕГО ЗОВУТ ФУ» Шаблон с мемом + ссылка на оригинальную серию: 🔴https://youtu.be/zkpWeRsDf3g?si=ICBIfg5kCz-nUN_R________________________2️⃣ «ПЕРЕПАЛАРНИС» ДВА ОНИГИНАЛЬНЫХ ШАБЛОНА: Один на русском языке, второй на не понятном+ссылки на двух автор",
       "topic": "ЕГО ЗОВУТ ФУ",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
@@ -359,7 +333,7 @@
       "tg_text": "☕️Доброе утро🤣 TikTok и YouTube, наверное, знают, что у меня мемный канал, поэтому и показывают такие цифры — «СИКС СЕВЕН»&#33; Ахахахахах&#33;💁‍♂️ Мем «67» плохо на меня влияет, хотя я сам этого не хочу. Стараюсь не думать об этом, но стоит мне увидеть на телефоне заряд 67%, как в голове сразу вспл",
       "topic": "СИКС СЕВЕН",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
@@ -368,16 +342,16 @@
       "tg_text": "🦠В Рунете вирусится мем:«Ушёл и по*уй, ушла эпоха»❓Видели такое? 👍-Да👎-Нет",
       "topic": "Ушёл и по*уй, ушла эпоха",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2593",
-      "tg_text": "🦠А еще в ТикТок и на Ютуб Шортс форсят мем:«Ты выпил мой сок»❓Хотели бы обзор на него?👍-Да👎-Нет 👍82👎21❤2😁1 807 views10:40",
+      "tg_text": "🦠А еще в ТикТок и на Ютуб Шортс форсят мем:«Ты выпил мой сок»❓Хотели бы обзор на него?👍-Да👎-Нет 👍86👎24❤2😁1 905 views10:40",
       "topic": "Ты выпил мой сок",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
@@ -386,7 +360,7 @@
       "tg_text": "🚦В TikTok началась вторая волна мемов про магазин: «Светофор»&#33;💁‍♂️Если во время первой волны пользователи активно шутили над самим магазином, то теперь в тренде появились ИИ-видео. С помощью нейросетей создают различные забавные ролики, посвящённые «Светофору».❓А вам попадались эти ИИ-мемы?👍-Да👎",
       "topic": "Светофор",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
@@ -395,7 +369,7 @@
       "tg_text": "🥚В TikTok завирусился мем:«Ээээ, отдай яйцо»&#33;💁‍♂️Пользователи активно распространяют ролики с этой фразой, создавая различные мемы, пародии и забавные переделки.❓А вам уже попадался этот мем?👍-Да👎-Нет",
       "topic": "Ээээ, отдай яйцо",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
@@ -404,16 +378,34 @@
       "tg_text": "🦠В ТикТок форсят мем:«Собери Дрип до -50»❓Видели такое? 👍-Да👎-Нет",
       "topic": "Собери Дрип до -50",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2604",
+      "tg_text": "🌊В ТикТок вторая волна мемов:«Трубку возьми»❓Шарите за этот мем?👍-Да👎-Нет 👎16👍14 179 views07:09",
+      "topic": "Трубку возьми",
+      "youtube_videos": [],
+      "detected_at": "2026-12-11 00:28"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2605",
+      "tg_text": "🦠В ТикТок форсят мем:«Тону п*зда»❓Видели такое?👍-ДА👎-НН 👎7👍1 67 views08:15",
+      "topic": "Тону п*зда",
+      "youtube_videos": [],
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Котенок в доспехах еле держится на ветру, но храбро сжимает меч - это новый мем о преодолении трудностейhttps://memepedia.ru/kotenok-s-mechom/ ❤44😁11😱5😢5 6.1K views11:57",
+      "tg_text": "Котенок в доспехах еле держится на ветру, но храбро сжимает меч - это новый мем о преодолении трудностейhttps://memepedia.ru/kotenok-s-mechom/ ❤44😁11😱5😢5 6.11K views11:57",
       "topic": "о преодолении трудностейhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
@@ -422,34 +414,34 @@
       "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.18K views09:35",
       "topic": "со снежным барсом",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.83K views07:57",
+      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.84K views07:57",
       "topic": "с Кодзимой новый",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 3.98K views06:31",
+      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 3.99K views06:31",
       "topic": "со спортивным костюмомhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁42❤12👍6🤬3😱2 1.79K views14:26",
+      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁44❤12👍6🤬3😱2 1.85K views14:26",
       "topic": "про банан пришел",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     },
     {
       "source": "tg_signal",
@@ -458,7 +450,7 @@
       "tg_text": "Дочь актера Робина Уилльямса написала в сторис эмоциональную реакцию на AI-слоп, прекрасно описав ~98% того, что я вижу, особенно за последнюю неделю.Пожалуйста, перестаньте присылать мне AI-видео с папой.Не надо думать, что я хочу это видеть или что «пойму» — нет, не хочу и не пойму. Если вы просто",
       "topic": "ну вроде похоже, пойдёт",
       "youtube_videos": [],
-      "detected_at": "2026-12-10 07:26"
+      "detected_at": "2026-12-11 00:28"
     }
   ]
 }
