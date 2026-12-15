@@ -18,7 +18,7 @@
       "thumb": "https://img.youtube.com/vi/lBovghwc3tk/mqdefault.jpg",
       "published": "2026-12-14T15:00:32+00:00",
       "hype_score": 5,
-      "related_videos": 129,
+      "related_videos": 130,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -42,7 +42,7 @@
       "thumb": "https://img.youtube.com/vi/jw_3a03YhkE/mqdefault.jpg",
       "published": "2026-12-14T14:00:30+00:00",
       "hype_score": 5,
-      "related_videos": 129,
+      "related_videos": 130,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -66,7 +66,7 @@
       "thumb": "https://img.youtube.com/vi/-IGoETLM_-M/mqdefault.jpg",
       "published": "2026-12-13T15:18:06+00:00",
       "hype_score": 5,
-      "related_videos": 129,
+      "related_videos": 130,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -90,7 +90,7 @@
       "thumb": "https://img.youtube.com/vi/dzMHG67DpmY/mqdefault.jpg",
       "published": "2026-12-13T14:00:28+00:00",
       "hype_score": 5,
-      "related_videos": 129,
+      "related_videos": 130,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -114,7 +114,7 @@
       "thumb": "https://img.youtube.com/vi/NzTjpGtvtt4/mqdefault.jpg",
       "published": "2026-12-12T15:00:09+00:00",
       "hype_score": 5,
-      "related_videos": 129,
+      "related_videos": 130,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -138,31 +138,7 @@
       "thumb": "https://img.youtube.com/vi/tXghQdDdaaM/mqdefault.jpg",
       "published": "2026-12-13T16:16:12+00:00",
       "hype_score": 2,
-      "related_videos": 5,
-      "channel_count": 2,
-      "has_games": false,
-      "game_count": 0,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "I Tested the Viral Clay Pot Heater in a Freezing Banya",
-      "topic": "minecraft",
-      "channel": "Life of Boris",
-      "author": "Life of Boris",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 7,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/Q4J24WBHY9I",
-      "thumb": "https://img.youtube.com/vi/Q4J24WBHY9I/mqdefault.jpg",
-      "published": "2026-12-06T16:00:01+00:00",
-      "hype_score": 2,
-      "related_videos": 5,
+      "related_videos": 4,
       "channel_count": 2,
       "has_games": false,
       "game_count": 0,
@@ -179,7 +155,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 10,
+      "age_days": 11,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/imQmbbcIrRg",
@@ -227,7 +203,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 7,
+      "age_days": 8,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/YzKPNpchfns",
@@ -251,7 +227,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 8,
+      "age_days": 9,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/K_diByJz4RE",
@@ -267,7 +243,7 @@
     {
       "source": "rss",
       "kind": "Video",
-      "title": "How My Slav Family Survived 19 Days With No Heat",
+      "title": "I Tested the Viral Clay Pot Heater in a Freezing Banya",
       "topic": "minecraft",
       "channel": "Life of Boris",
       "author": "Life of Boris",
@@ -275,14 +251,14 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 14,
+      "age_days": 8,
       "vpd": 0,
       "grade": "📡",
-      "url": "https://youtu.be/Pnow2ickFgU",
-      "thumb": "https://img.youtube.com/vi/Pnow2ickFgU/mqdefault.jpg",
-      "published": "2026-11-29T21:52:58+00:00",
+      "url": "https://youtu.be/Q4J24WBHY9I",
+      "thumb": "https://img.youtube.com/vi/Q4J24WBHY9I/mqdefault.jpg",
+      "published": "2026-12-06T16:00:01+00:00",
       "hype_score": 1,
-      "related_videos": 5,
+      "related_videos": 4,
       "channel_count": 2,
       "has_games": false,
       "game_count": 0,
@@ -299,7 +275,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 3,
+      "age_days": 4,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/I55ocYoldSM",
@@ -323,7 +299,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 4,
+      "age_days": 5,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/nnooeqRW3NE",
@@ -347,12 +323,36 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 6,
+      "age_days": 7,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/QK9igZZ5kpk",
       "thumb": "https://img.youtube.com/vi/QK9igZZ5kpk/mqdefault.jpg",
       "published": "2026-12-07T22:00:20+00:00",
+      "hype_score": 1,
+      "related_videos": 1,
+      "channel_count": 1,
+      "has_games": false,
+      "game_count": 0,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
+      "title": "KIDNAPPED by the SHADOW KNIGHT!",
+      "topic": "gaming",
+      "channel": "Aphmau",
+      "author": "Aphmau",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/bJWgCFfAkYc",
+      "thumb": "https://img.youtube.com/vi/bJWgCFfAkYc/mqdefault.jpg",
+      "published": "2026-12-14T23:28:02+00:00",
       "hype_score": 1,
       "related_videos": 1,
       "channel_count": 1,
@@ -383,30 +383,6 @@
       "has_games": false,
       "game_count": 0,
       "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "Aphmau PoV ENDERCUP! #Endercup #MinecraftPartner",
-      "topic": "gaming",
-      "channel": "Aphmau",
-      "author": "Aphmau",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/Ve85yBDko_o",
-      "thumb": "https://img.youtube.com/vi/Ve85yBDko_o/mqdefault.jpg",
-      "published": "2026-12-13T20:26:42+00:00",
-      "hype_score": 1,
-      "related_videos": 1,
-      "channel_count": 1,
-      "has_games": false,
-      "game_count": 0,
-      "niche_free": false
     }
   ],
   "google_trends": [],
@@ -420,7 +396,7 @@
       "tg_text": "🎥 В TikTok завирусились сразу несколько мемов со стримером Реджибоем&#33;На этот раз пользователи активно форсят три момента с его участием: «Обстрел глиной», «Шо? Не слышу» и ремикс на трек «Газява», под который уже успели снять множество клипов.💁‍♂️Все три фрагмента набирают популярность и становя",
       "topic": "Обстрел глиной",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
@@ -429,7 +405,7 @@
       "tg_text": "🍗 В интернете набирают популярность мемы про пакистанский ресторан MFC&#33;💁‍♂️Заведение стало вируситься благодаря сходству с известной сетью KFC — пользователи заметили явную пародию на популярный фастфуд и начали создавать на эту тему мемы и шуточные ролики.😂 Мем начал набирать обороты ещё в конц",
       "topic": "начал набирать обороты ещ",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
@@ -438,7 +414,7 @@
       "tg_text": "🌊 Мем с жителем из Minecraft получил уже третью волну популярности&#33;💁‍♂️На этот раз пользователи решили пойти дальше обычных шуток: теперь они снимают целые страшилки и придумывают жуткие истории, связанные с этим персонажем.❓Вам уже попадались подобные мемы? 👍-Да👎-Нет",
       "topic": "с жителем из Minecraft получил уже треть",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
@@ -447,7 +423,7 @@
       "tg_text": "📹ОРИГИНАЛЬНЫЙ РОЛИК И МЕМНЫЙ ШАБЛОН С МЕМОМ:«ПЕТРИК КАПУСТОЧКА»💁‍♂️Разбирайте братва",
       "topic": "ПЕТРИК КАПУСТОЧКА",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
@@ -456,7 +432,7 @@
       "tg_text": "🔂В ТикТок продолжение мема:«СУПЕР БОСС-МОЛОКОСОС»💁‍♂️Но только на этот раз, мем называется: «Значит ты не узнаёшь меня»❓Видели такое? 👍-Да👎-Нет",
       "topic": "СУПЕР БОСС-МОЛОКОСОС",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
@@ -465,43 +441,43 @@
       "tg_text": "Котенок в доспехах еле держится на ветру, но храбро сжимает меч - это новый мем о преодолении трудностейhttps://memepedia.ru/kotenok-s-mechom/ ❤44😁11😱5😢5 6.12K views11:57",
       "topic": "о преодолении трудностейhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.21K views09:35",
+      "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.22K views09:35",
       "topic": "со снежным барсом",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.87K views07:57",
+      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.88K views07:57",
       "topic": "с Кодзимой новый",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.05K views06:31",
+      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.07K views06:31",
       "topic": "со спортивным костюмомhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁48❤12👍6🤬3😱2 2.11K views14:26",
+      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁48❤12👍6🤬3😱2 2.16K views14:26",
       "topic": "про банан пришел",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     },
     {
       "source": "tg_signal",
@@ -510,7 +486,7 @@
       "tg_text": "Дочь актера Робина Уилльямса написала в сторис эмоциональную реакцию на AI-слоп, прекрасно описав ~98% того, что я вижу, особенно за последнюю неделю.Пожалуйста, перестаньте присылать мне AI-видео с папой.Не надо думать, что я хочу это видеть или что «пойму» — нет, не хочу и не пойму. Если вы просто",
       "topic": "ну вроде похоже, пойдёт",
       "youtube_videos": [],
-      "detected_at": "2026-12-14 07:26"
+      "detected_at": "2026-12-15 00:28"
     }
   ]
 }
