@@ -18,7 +18,7 @@
       "thumb": "https://img.youtube.com/vi/CPKSkRXcjLc/mqdefault.jpg",
       "published": "2026-12-16T15:00:07+00:00",
       "hype_score": 5,
-      "related_videos": 139,
+      "related_videos": 136,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -42,7 +42,7 @@
       "thumb": "https://img.youtube.com/vi/_GOAB8gdbpI/mqdefault.jpg",
       "published": "2026-12-16T14:00:04+00:00",
       "hype_score": 5,
-      "related_videos": 139,
+      "related_videos": 136,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -66,7 +66,7 @@
       "thumb": "https://img.youtube.com/vi/v8ZLkW0oRF8/mqdefault.jpg",
       "published": "2026-12-15T15:30:20+00:00",
       "hype_score": 5,
-      "related_videos": 139,
+      "related_videos": 136,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -90,7 +90,7 @@
       "thumb": "https://img.youtube.com/vi/bVk-KxITtlc/mqdefault.jpg",
       "published": "2026-12-15T12:00:17+00:00",
       "hype_score": 5,
-      "related_videos": 139,
+      "related_videos": 136,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -114,7 +114,7 @@
       "thumb": "https://img.youtube.com/vi/lBovghwc3tk/mqdefault.jpg",
       "published": "2026-12-14T15:00:32+00:00",
       "hype_score": 5,
-      "related_videos": 139,
+      "related_videos": 136,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -131,7 +131,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 2,
+      "age_days": 3,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/tXghQdDdaaM",
@@ -155,7 +155,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 12,
+      "age_days": 13,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/imQmbbcIrRg",
@@ -179,7 +179,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 9,
+      "age_days": 10,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/YzKPNpchfns",
@@ -203,7 +203,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 8,
+      "age_days": 9,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/UYmhqPmxiJE",
@@ -227,7 +227,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 10,
+      "age_days": 11,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/K_diByJz4RE",
@@ -251,7 +251,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 9,
+      "age_days": 10,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/Q4J24WBHY9I",
@@ -267,6 +267,30 @@
     {
       "source": "rss",
       "kind": "Video",
+      "title": "Chess, But The Pieces are FAT",
+      "topic": "gaming",
+      "channel": "SSundee",
+      "author": "SSundee",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/SGkUDz6SvVw",
+      "thumb": "https://img.youtube.com/vi/SGkUDz6SvVw/mqdefault.jpg",
+      "published": "2026-12-16T23:30:50+00:00",
+      "hype_score": 1,
+      "related_videos": 1,
+      "channel_count": 1,
+      "has_games": false,
+      "game_count": 0,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
       "title": "Surviving an Alien Invasion in Road To Area 51",
       "topic": "gaming",
       "channel": "SSundee",
@@ -275,7 +299,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 2,
+      "age_days": 3,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/uCx65hUn2KM",
@@ -299,7 +323,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 5,
+      "age_days": 6,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/I55ocYoldSM",
@@ -323,7 +347,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 6,
+      "age_days": 7,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/nnooeqRW3NE",
@@ -347,36 +371,12 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 8,
+      "age_days": 9,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/QK9igZZ5kpk",
       "thumb": "https://img.youtube.com/vi/QK9igZZ5kpk/mqdefault.jpg",
       "published": "2026-12-07T22:00:20+00:00",
-      "hype_score": 1,
-      "related_videos": 1,
-      "channel_count": 1,
-      "has_games": false,
-      "game_count": 0,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "EVERYONE is CRYING!",
-      "topic": "gaming",
-      "channel": "Aphmau",
-      "author": "Aphmau",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/1fDkDruHBMs",
-      "thumb": "https://img.youtube.com/vi/1fDkDruHBMs/mqdefault.jpg",
-      "published": "2026-12-15T22:35:14+00:00",
       "hype_score": 1,
       "related_videos": 1,
       "channel_count": 1,
@@ -392,38 +392,20 @@
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
-      "tg_post_url": "https://t.me/memolodjiya/2638",
-      "tg_text": "🦠В ТикТок достиг пика популярности мем: «Охренеть, он настоящий&#33;»❓Видели такое? 👍-До👎-Нит",
-      "topic": "Охренеть, он настоящий&#33;",
-      "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
-    },
-    {
-      "source": "tg_signal",
-      "tg_channel": "memolodjiya",
-      "tg_post_url": "https://t.me/memolodjiya/2640",
-      "tg_text": "🦠Ещё в ТикТок форсят мем:«О да, жуть как страшно»❓Видели такое? 👍48👎34❤2 716 views10:35",
-      "topic": "О да, жуть как страшно",
-      "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
-    },
-    {
-      "source": "tg_signal",
-      "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2642",
       "tg_text": "🎵В ТикТок сново стала популярна песня Некоглая:«Влетел с двух ног, ведь это Колян»❓Шарите за этот мем? 👍-Да👎-НН",
       "topic": "Влетел с двух ног, ведь это Колян",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2644",
-      "tg_text": "🆕Новое видео на Ютуб:«Я дал тебе шанс а ты профукал его - Откуда мем?»❤️Приятного просмотра 👇Смотреть тут👇https://youtu.be/tAIj3U4M9ak?si=XDpmezcE04hLh7jN ❤19 673 views12:51",
+      "tg_text": "🆕Новое видео на Ютуб:«Я дал тебе шанс а ты профукал его - Откуда мем?»❤️Приятного просмотра 👇Смотреть тут👇https://youtu.be/tAIj3U4M9ak?si=XDpmezcE04hLh7jN ❤19 734 views12:51",
       "topic": "Я дал тебе шанс а ты профукал его - Откуда мем?",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
@@ -432,16 +414,16 @@
       "tg_text": "🔑 В TikTok завирусилось продолжение мема про «Юпитерский инцидент 2011»&#33;💁‍♂️На этот раз пользователи создают шуточные ролики, в которых за стримером гонятся ключи, но уже не в воздухе, а по земле.❓А вам попадались подобные мемы? 👍-До👎-НН",
       "topic": "Юпитерский инцидент 2011",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2650",
-      "tg_text": "😻В ТикТок форсят мем с красным котом который веляет хвостом❓Видели такое? 👍-Да 👎-НН 👍51👎25 472 views09:49",
+      "tg_text": "😻В ТикТок форсят мем с красным котом который веляет хвостом❓Видели такое? 👍-Да 👎-НН 👍66👎26 633 views09:49",
       "topic": "с красным котом который веляет хвостом",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
@@ -450,7 +432,7 @@
       "tg_text": "💁‍♂️Мем: «Что такое? Почему ты так смотришь?» 📈Достиг пика популярности&#33;📱 Пользователи активно используют знакомую фразу в своих роликах, создавая различные пародии и мемы на самые разные жизненные ситуации.❓А вам попадался этот мем?👍-Да👎-Нет",
       "topic": "Что такое? Почему ты так смотришь?",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
@@ -459,7 +441,25 @@
       "tg_text": "🦠В ТикТок форсят мем: «Худею»❓Видели такое? 👍-Да👎-Нет",
       "topic": "Худею",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2659",
+      "tg_text": "🦠В TikTok завирусился мем: «Хаги Ваги с одной ногой»&#33;💁‍♂️Пользователи иронизируют над качеством игрушки и создают самые разные шуточные ролики, обыгрывая её необычный внешний вид.❓А вам уже попадался этот мем?👍-Да👎-Нет",
+      "topic": "Хаги Ваги с одной ногой",
+      "youtube_videos": [],
+      "detected_at": "2026-12-17 00:28"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2661",
+      "tg_text": "❄️В ТикТок форсят мем: «Снег не жрать»❓Видели такое? 👍-Да👎-Нет 👎4👍3 75 views08:15",
+      "topic": "Снег не жрать",
+      "youtube_videos": [],
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
@@ -468,16 +468,16 @@
       "tg_text": "Котенок в доспехах еле держится на ветру, но храбро сжимает меч - это новый мем о преодолении трудностейhttps://memepedia.ru/kotenok-s-mechom/ ❤44😁11😱5😢5 6.13K views11:57",
       "topic": "о преодолении трудностейhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.22K views09:35",
+      "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.23K views09:35",
       "topic": "со снежным барсом",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
@@ -486,25 +486,25 @@
       "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.89K views07:57",
       "topic": "с Кодзимой новый",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.09K views06:31",
+      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.1K views06:31",
       "topic": "со спортивным костюмомhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁48❤12👍6🤬3😱2 2.23K views14:26",
+      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁48❤12👍6🤬3😱2 2.26K views14:26",
       "topic": "про банан пришел",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     },
     {
       "source": "tg_signal",
@@ -513,7 +513,7 @@
       "tg_text": "Дочь актера Робина Уилльямса написала в сторис эмоциональную реакцию на AI-слоп, прекрасно описав ~98% того, что я вижу, особенно за последнюю неделю.Пожалуйста, перестаньте присылать мне AI-видео с папой.Не надо думать, что я хочу это видеть или что «пойму» — нет, не хочу и не пойму. Если вы просто",
       "topic": "ну вроде похоже, пойдёт",
       "youtube_videos": [],
-      "detected_at": "2026-12-16 07:26"
+      "detected_at": "2026-12-17 00:28"
     }
   ]
 }
