@@ -18,7 +18,7 @@
       "thumb": "https://img.youtube.com/vi/jLhTI3yl05g/mqdefault.jpg",
       "published": "2026-12-17T15:00:06+00:00",
       "hype_score": 5,
-      "related_videos": 136,
+      "related_videos": 134,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -42,7 +42,7 @@
       "thumb": "https://img.youtube.com/vi/XJMl5QKiha0/mqdefault.jpg",
       "published": "2026-12-17T12:00:13+00:00",
       "hype_score": 5,
-      "related_videos": 136,
+      "related_videos": 134,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -66,7 +66,7 @@
       "thumb": "https://img.youtube.com/vi/CPKSkRXcjLc/mqdefault.jpg",
       "published": "2026-12-16T15:00:07+00:00",
       "hype_score": 5,
-      "related_videos": 136,
+      "related_videos": 134,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -90,7 +90,7 @@
       "thumb": "https://img.youtube.com/vi/_GOAB8gdbpI/mqdefault.jpg",
       "published": "2026-12-16T14:00:04+00:00",
       "hype_score": 5,
-      "related_videos": 136,
+      "related_videos": 134,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -107,14 +107,14 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 1,
+      "age_days": 2,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/v8ZLkW0oRF8",
       "thumb": "https://img.youtube.com/vi/v8ZLkW0oRF8/mqdefault.jpg",
       "published": "2026-12-15T15:30:20+00:00",
       "hype_score": 5,
-      "related_videos": 136,
+      "related_videos": 134,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -131,7 +131,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 3,
+      "age_days": 4,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/tXghQdDdaaM",
@@ -147,6 +147,30 @@
     {
       "source": "rss",
       "kind": "Video",
+      "title": "I Tried to CHEAT During FINALS WEEK!",
+      "topic": "tried",
+      "channel": "ItsFunneh",
+      "author": "ItsFunneh",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/Yk0RPUXEYG0",
+      "thumb": "https://img.youtube.com/vi/Yk0RPUXEYG0/mqdefault.jpg",
+      "published": "2026-12-17T20:00:30+00:00",
+      "hype_score": 2,
+      "related_videos": 3,
+      "channel_count": 3,
+      "has_games": true,
+      "game_count": 5,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
       "title": "Can You Find Us? Goofy Gorillas Prop Hunt!",
       "topic": "hunt",
       "channel": "ItsFunneh",
@@ -155,7 +179,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 13,
+      "age_days": 14,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/imQmbbcIrRg",
@@ -179,38 +203,14 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 10,
+      "age_days": 11,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/YzKPNpchfns",
       "thumb": "https://img.youtube.com/vi/YzKPNpchfns/mqdefault.jpg",
       "published": "2026-12-06T20:30:03+00:00",
       "hype_score": 2,
-      "related_videos": 4,
-      "channel_count": 3,
-      "has_games": true,
-      "game_count": 5,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "YOU Came Back From the DEAD!",
-      "topic": "back",
-      "channel": "Aphmau",
-      "author": "Aphmau",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 9,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/UYmhqPmxiJE",
-      "thumb": "https://img.youtube.com/vi/UYmhqPmxiJE/mqdefault.jpg",
-      "published": "2026-12-07T23:03:35+00:00",
-      "hype_score": 2,
-      "related_videos": 4,
+      "related_videos": 3,
       "channel_count": 3,
       "has_games": true,
       "game_count": 5,
@@ -227,7 +227,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 11,
+      "age_days": 12,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/K_diByJz4RE",
@@ -251,7 +251,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 10,
+      "age_days": 11,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/Q4J24WBHY9I",
@@ -299,7 +299,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 3,
+      "age_days": 4,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/uCx65hUn2KM",
@@ -323,7 +323,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 6,
+      "age_days": 7,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/I55ocYoldSM",
@@ -347,7 +347,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 7,
+      "age_days": 8,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/nnooeqRW3NE",
@@ -371,7 +371,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 9,
+      "age_days": 10,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/QK9igZZ5kpk",
@@ -392,29 +392,11 @@
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
-      "tg_post_url": "https://t.me/memolodjiya/2644",
-      "tg_text": "🆕Новое видео на Ютуб:«Я дал тебе шанс а ты профукал его - Откуда мем?»❤️Приятного просмотра 👇Смотреть тут👇https://youtu.be/tAIj3U4M9ak?si=XDpmezcE04hLh7jN ❤20 782 views12:51",
-      "topic": "Я дал тебе шанс а ты профукал его - Откуда мем?",
-      "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
-    },
-    {
-      "source": "tg_signal",
-      "tg_channel": "memolodjiya",
-      "tg_post_url": "https://t.me/memolodjiya/2645",
-      "tg_text": "🔑 В TikTok завирусилось продолжение мема про «Юпитерский инцидент 2011»&#33;💁‍♂️На этот раз пользователи создают шуточные ролики, в которых за стримером гонятся ключи, но уже не в воздухе, а по земле.❓А вам попадались подобные мемы? 👍-До👎-НН",
-      "topic": "Юпитерский инцидент 2011",
-      "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
-    },
-    {
-      "source": "tg_signal",
-      "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2650",
-      "tg_text": "😻В ТикТок форсят мем с красным котом который веляет хвостом❓Видели такое? 👍-Да 👎-НН 👍70👎27 718 views09:49",
+      "tg_text": "😻В ТикТок форсят мем с красным котом который веляет хвостом❓Видели такое? 👍-Да 👎-НН 👍75👎31 795 views09:49",
       "topic": "с красным котом который веляет хвостом",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
@@ -423,7 +405,7 @@
       "tg_text": "💁‍♂️Мем: «Что такое? Почему ты так смотришь?» 📈Достиг пика популярности&#33;📱 Пользователи активно используют знакомую фразу в своих роликах, создавая различные пародии и мемы на самые разные жизненные ситуации.❓А вам попадался этот мем?👍-Да👎-Нет",
       "topic": "Что такое? Почему ты так смотришь?",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
@@ -432,7 +414,7 @@
       "tg_text": "🦠В ТикТок форсят мем: «Худею»❓Видели такое? 👍-Да👎-Нет",
       "topic": "Худею",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
@@ -441,16 +423,16 @@
       "tg_text": "🦠В TikTok завирусился мем: «Хаги Ваги с одной ногой»&#33;💁‍♂️Пользователи иронизируют над качеством игрушки и создают самые разные шуточные ролики, обыгрывая её необычный внешний вид.❓А вам уже попадался этот мем?👍-Да👎-Нет",
       "topic": "Хаги Ваги с одной ногой",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2661",
-      "tg_text": "❄️В ТикТок форсят мем: «Снег не жрать»❓Видели такое? 👍-Да👎-Нет 👎36👍18 516 views08:15",
+      "tg_text": "❄️В ТикТок форсят мем: «Снег не жрать»❓Видели такое? 👍-Да👎-Нет 👎42👍19 692 views08:15",
       "topic": "Снег не жрать",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
@@ -459,7 +441,16 @@
       "tg_text": "🦠В ТикТок форсят мем: «Зумерские зумерочки»❓Видели подобные мемы? 👍-Да👎-Нет",
       "topic": "Зумерские зумерочки",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2665",
+      "tg_text": "📹ШАБЛОНЫ ПО СЕГОДНЯШНЕМУ КОМБО-ОБЗОРУ1️⃣ «ВПИТАЛИ» ОРИГИНАЛЬНЫЙ ШАБЛОН И ОРИГИЛЬНОЕ ВИДЕО,+СССЫКА НА ТИКТОК ЭТИХ БРАТЬЕВ: https://vm.tiktok.com/ZGd43SGLY/________________________2️⃣ «Я ЗОЛ И РАЗГНЕВАН» ОРИГИНАЛЬНЫЙ ШАБЛОН________________________3️⃣ «ОХРЕНЕТЬ, ОН НАСТОЯЩИЙ»ОРИГИНАЛЬНЫЙ ШАБЛОН",
+      "topic": "ВПИТАЛИ",
+      "youtube_videos": [],
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
@@ -468,43 +459,43 @@
       "tg_text": "Котенок в доспехах еле держится на ветру, но храбро сжимает меч - это новый мем о преодолении трудностейhttps://memepedia.ru/kotenok-s-mechom/ ❤44😁11😱5😢5 6.14K views11:57",
       "topic": "о преодолении трудностейhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.23K views09:35",
+      "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.24K views09:35",
       "topic": "со снежным барсом",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.9K views07:57",
+      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.91K views07:57",
       "topic": "с Кодзимой новый",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.11K views06:31",
+      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.12K views06:31",
       "topic": "со спортивным костюмомhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁48❤12👍6🤬3😱2 2.29K views14:26",
+      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁48❤13👍6🤬3😱2 2.32K views14:26",
       "topic": "про банан пришел",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     },
     {
       "source": "tg_signal",
@@ -513,7 +504,7 @@
       "tg_text": "Дочь актера Робина Уилльямса написала в сторис эмоциональную реакцию на AI-слоп, прекрасно описав ~98% того, что я вижу, особенно за последнюю неделю.Пожалуйста, перестаньте присылать мне AI-видео с папой.Не надо думать, что я хочу это видеть или что «пойму» — нет, не хочу и не пойму. Если вы просто",
       "topic": "ну вроде похоже, пойдёт",
       "youtube_videos": [],
-      "detected_at": "2026-12-17 07:26"
+      "detected_at": "2026-12-18 00:28"
     }
   ]
 }
