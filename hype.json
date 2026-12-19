@@ -3,6 +3,30 @@
     {
       "source": "rss",
       "kind": "Video",
+      "title": "НОВЫЙ ГОД КАЖДЫЙ ГОД КАЖДЫЙ ГОД НОВЫЙ ГОД",
+      "topic": "roblox",
+      "channel": "Holy Baam",
+      "author": "Holy Baam",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/MUlKoAE7TM8",
+      "thumb": "https://img.youtube.com/vi/MUlKoAE7TM8/mqdefault.jpg",
+      "published": "2026-12-18T16:00:15+00:00",
+      "hype_score": 5,
+      "related_videos": 130,
+      "channel_count": 10,
+      "has_games": true,
+      "game_count": 5,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
       "title": "Привет от Злого Бати из игры Побег от Бати",
       "topic": "roblox",
       "channel": "Holy Baam",
@@ -18,7 +42,7 @@
       "thumb": "https://img.youtube.com/vi/lkk7FmH6yFE/mqdefault.jpg",
       "published": "2026-12-18T15:00:34+00:00",
       "hype_score": 5,
-      "related_videos": 135,
+      "related_videos": 130,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -42,7 +66,7 @@
       "thumb": "https://img.youtube.com/vi/5V3h9ykLaas/mqdefault.jpg",
       "published": "2026-12-18T14:00:07+00:00",
       "hype_score": 5,
-      "related_videos": 135,
+      "related_videos": 130,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -66,7 +90,7 @@
       "thumb": "https://img.youtube.com/vi/jLhTI3yl05g/mqdefault.jpg",
       "published": "2026-12-17T15:00:06+00:00",
       "hype_score": 5,
-      "related_videos": 135,
+      "related_videos": 130,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -90,31 +114,7 @@
       "thumb": "https://img.youtube.com/vi/XJMl5QKiha0/mqdefault.jpg",
       "published": "2026-12-17T12:00:13+00:00",
       "hype_score": 5,
-      "related_videos": 135,
-      "channel_count": 10,
-      "has_games": true,
-      "game_count": 5,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "Игра где нельзя ПУКАТЬ в Роблоксе..",
-      "topic": "roblox",
-      "channel": "Holy Baam",
-      "author": "Holy Baam",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 2,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/CPKSkRXcjLc",
-      "thumb": "https://img.youtube.com/vi/CPKSkRXcjLc/mqdefault.jpg",
-      "published": "2026-12-16T15:00:07+00:00",
-      "hype_score": 5,
-      "related_videos": 135,
+      "related_videos": 130,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -131,7 +131,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 4,
+      "age_days": 5,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/tXghQdDdaaM",
@@ -147,78 +147,6 @@
     {
       "source": "rss",
       "kind": "Video",
-      "title": "I Tried to CHEAT During FINALS WEEK!",
-      "topic": "tried",
-      "channel": "ItsFunneh",
-      "author": "ItsFunneh",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/Yk0RPUXEYG0",
-      "thumb": "https://img.youtube.com/vi/Yk0RPUXEYG0/mqdefault.jpg",
-      "published": "2026-12-17T20:00:30+00:00",
-      "hype_score": 2,
-      "related_videos": 3,
-      "channel_count": 3,
-      "has_games": true,
-      "game_count": 5,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "Can You Find Us? Goofy Gorillas Prop Hunt!",
-      "topic": "hunt",
-      "channel": "ItsFunneh",
-      "author": "ItsFunneh",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 14,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/imQmbbcIrRg",
-      "thumb": "https://img.youtube.com/vi/imQmbbcIrRg/mqdefault.jpg",
-      "published": "2026-12-03T20:00:06+00:00",
-      "hype_score": 2,
-      "related_videos": 3,
-      "channel_count": 3,
-      "has_games": true,
-      "game_count": 5,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "The TRUTH About the 2011 JUPITER INCIDENT",
-      "topic": "jupiter",
-      "channel": "SSundee",
-      "author": "SSundee",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 11,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/YzKPNpchfns",
-      "thumb": "https://img.youtube.com/vi/YzKPNpchfns/mqdefault.jpg",
-      "published": "2026-12-06T20:30:03+00:00",
-      "hype_score": 2,
-      "related_videos": 3,
-      "channel_count": 3,
-      "has_games": true,
-      "game_count": 5,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
       "title": "I Tested the Viral Clay Pot Heater in a Freezing Banya",
       "topic": "minecraft",
       "channel": "Life of Boris",
@@ -227,7 +155,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 11,
+      "age_days": 12,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/Q4J24WBHY9I",
@@ -243,6 +171,30 @@
     {
       "source": "rss",
       "kind": "Video",
+      "title": "I Tried to CHEAT During FINALS WEEK!",
+      "topic": "gaming",
+      "channel": "ItsFunneh",
+      "author": "ItsFunneh",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/Yk0RPUXEYG0",
+      "thumb": "https://img.youtube.com/vi/Yk0RPUXEYG0/mqdefault.jpg",
+      "published": "2026-12-17T20:00:30+00:00",
+      "hype_score": 1,
+      "related_videos": 1,
+      "channel_count": 1,
+      "has_games": false,
+      "game_count": 0,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
       "title": "Chess, But The Pieces are FAT",
       "topic": "gaming",
       "channel": "SSundee",
@@ -251,7 +203,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 1,
+      "age_days": 2,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/SGkUDz6SvVw",
@@ -275,7 +227,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 4,
+      "age_days": 5,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/uCx65hUn2KM",
@@ -299,7 +251,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 7,
+      "age_days": 8,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/I55ocYoldSM",
@@ -323,7 +275,7 @@
       "views_str": "?",
       "subs": 0,
       "subs_str": "",
-      "age_days": 8,
+      "age_days": 9,
       "vpd": 0,
       "grade": "📡",
       "url": "https://youtu.be/nnooeqRW3NE",
@@ -335,59 +287,9 @@
       "has_games": false,
       "game_count": 0,
       "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "Starting as a NOOB in SNIPE For ANIMALS",
-      "topic": "gaming",
-      "channel": "SSundee",
-      "author": "SSundee",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 10,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/QK9igZZ5kpk",
-      "thumb": "https://img.youtube.com/vi/QK9igZZ5kpk/mqdefault.jpg",
-      "published": "2026-12-07T22:00:20+00:00",
-      "hype_score": 1,
-      "related_videos": 1,
-      "channel_count": 1,
-      "has_games": false,
-      "game_count": 0,
-      "niche_free": false
     }
   ],
-  "google_trends": [
-    {
-      "source": "google_trends",
-      "kind": "Trend",
-      "title": "basketball games",
-      "topic": "basketball games",
-      "channel": "Google Trends US",
-      "author": "Google Trends",
-      "views": 200,
-      "views_str": "200+",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 200,
-      "grade": "🔥",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "thumb": "",
-      "published": "сейчас",
-      "hype_score": 7,
-      "related_videos": 0,
-      "channel_count": 0,
-      "has_games": false,
-      "game_count": 0,
-      "niche_free": false,
-      "is_gaming": true
-    }
-  ],
+  "google_trends": [],
   "hype_validated": [],
   "tiktok": [],
   "tg_signals": [
@@ -398,7 +300,7 @@
       "tg_text": "💁‍♂️Мем: «Что такое? Почему ты так смотришь?» 📈Достиг пика популярности&#33;📱 Пользователи активно используют знакомую фразу в своих роликах, создавая различные пародии и мемы на самые разные жизненные ситуации.❓А вам попадался этот мем?👍-Да👎-Нет",
       "topic": "Что такое? Почему ты так смотришь?",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
@@ -407,7 +309,7 @@
       "tg_text": "🦠В ТикТок форсят мем: «Худею»❓Видели такое? 👍-Да👎-Нет",
       "topic": "Худею",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
@@ -416,16 +318,16 @@
       "tg_text": "🦠В TikTok завирусился мем: «Хаги Ваги с одной ногой»&#33;💁‍♂️Пользователи иронизируют над качеством игрушки и создают самые разные шуточные ролики, обыгрывая её необычный внешний вид.❓А вам уже попадался этот мем?👍-Да👎-Нет",
       "topic": "Хаги Ваги с одной ногой",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2661",
-      "tg_text": "❄️В ТикТок форсят мем: «Снег не жрать»❓Видели такое? 👍-Да👎-Нет 👎46👍22 777 views08:15",
+      "tg_text": "❄️В ТикТок форсят мем: «Снег не жрать»❓Видели такое? 👍-Да👎-Нет 👎46👍22 821 views08:15",
       "topic": "Снег не жрать",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
@@ -434,7 +336,7 @@
       "tg_text": "🦠В ТикТок форсят мем: «Зумерские зумерочки»❓Видели подобные мемы? 👍-Да👎-Нет",
       "topic": "Зумерские зумерочки",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
@@ -443,7 +345,7 @@
       "tg_text": "📹ШАБЛОНЫ ПО СЕГОДНЯШНЕМУ КОМБО-ОБЗОРУ1️⃣ «ВПИТАЛИ» ОРИГИНАЛЬНЫЙ ШАБЛОН И ОРИГИЛЬНОЕ ВИДЕО,+СССЫКА НА ТИКТОК ЭТИХ БРАТЬЕВ: https://vm.tiktok.com/ZGd43SGLY/________________________2️⃣ «Я ЗОЛ И РАЗГНЕВАН» ОРИГИНАЛЬНЫЙ ШАБЛОН________________________3️⃣ «ОХРЕНЕТЬ, ОН НАСТОЯЩИЙ»ОРИГИНАЛЬНЫЙ ШАБЛОН",
       "topic": "ВПИТАЛИ",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
@@ -452,16 +354,16 @@
       "tg_text": "🦠В TikTok набирает популярность мем: «Ты разрушил мою мечту&#33;»💁‍♂️Пользователи подхватили эту фразу и начали обыгрывать её в самых разных жизненных ситуациях❓А вам уже попадался этот мем?👍-Да👎-Нет",
       "topic": "Ты разрушил мою мечту&#33;",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2674",
-      "tg_text": "🆕Новое видео на Ютуб:«Что такое почему ты так смотришь - Откуда мем?»❤️Приятного просмотра👇https://youtu.be/YAo4-6z-5RI?si=ZiOuGChVm0OSUyUM 👍11🔥1 232 views14:13",
+      "tg_text": "🆕Новое видео на Ютуб:«Что такое почему ты так смотришь - Откуда мем?»❤️Приятного просмотра👇https://youtu.be/YAo4-6z-5RI?si=ZiOuGChVm0OSUyUM 👍23🔥1 525 views14:13",
       "topic": "Что такое почему ты так смотришь - Откуда мем?",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
@@ -470,43 +372,43 @@
       "tg_text": "Котенок в доспехах еле держится на ветру, но храбро сжимает меч - это новый мем о преодолении трудностейhttps://memepedia.ru/kotenok-s-mechom/ ❤44😁11😱5😢5 6.14K views11:57",
       "topic": "о преодолении трудностейhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.24K views09:35",
+      "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.25K views09:35",
       "topic": "со снежным барсом",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.91K views07:57",
+      "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 4.92K views07:57",
       "topic": "с Кодзимой новый",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.13K views06:31",
+      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.14K views06:31",
       "topic": "со спортивным костюмомhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁48❤13👍6🤬3😱2 2.34K views14:26",
+      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁48❤13👍6🤬3😱2 2.36K views14:26",
       "topic": "про банан пришел",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     },
     {
       "source": "tg_signal",
@@ -515,7 +417,7 @@
       "tg_text": "Дочь актера Робина Уилльямса написала в сторис эмоциональную реакцию на AI-слоп, прекрасно описав ~98% того, что я вижу, особенно за последнюю неделю.Пожалуйста, перестаньте присылать мне AI-видео с папой.Не надо думать, что я хочу это видеть или что «пойму» — нет, не хочу и не пойму. Если вы просто",
       "topic": "ну вроде похоже, пойдёт",
       "youtube_videos": [],
-      "detected_at": "2026-12-18 07:26"
+      "detected_at": "2026-12-19 00:28"
     }
   ]
 }
