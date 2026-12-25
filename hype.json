@@ -3,6 +3,54 @@
     {
       "source": "rss",
       "kind": "Video",
+      "title": "ЗРЯ Я УГНАЛ МАШИНУ У ЗЛОГО БАТИ!😱 СБЕЖАЛ НА ЖИГУЛИ В ПОБЕГЕ ОТ БАТИ!😂",
+      "topic": "roblox",
+      "channel": "Holy Baam",
+      "author": "Holy Baam",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/028sVIDIPQE",
+      "thumb": "https://img.youtube.com/vi/028sVIDIPQE/mqdefault.jpg",
+      "published": "2026-12-25T15:00:39+00:00",
+      "hype_score": 5,
+      "related_videos": 122,
+      "channel_count": 10,
+      "has_games": true,
+      "game_count": 5,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
+      "title": "Как получить Новогоднюю концовку в Побег от блогера?",
+      "topic": "roblox",
+      "channel": "Holy Baam",
+      "author": "Holy Baam",
+      "views": 0,
+      "views_str": "?",
+      "subs": 0,
+      "subs_str": "",
+      "age_days": 1,
+      "vpd": 0,
+      "grade": "📡",
+      "url": "https://youtu.be/H8krmwGdnPw",
+      "thumb": "https://img.youtube.com/vi/H8krmwGdnPw/mqdefault.jpg",
+      "published": "2026-12-25T15:00:24+00:00",
+      "hype_score": 5,
+      "related_videos": 122,
+      "channel_count": 10,
+      "has_games": true,
+      "game_count": 5,
+      "niche_free": false
+    },
+    {
+      "source": "rss",
+      "kind": "Video",
       "title": "У меня есть ЯСТРЯБИТЕЛЬ в РОБЛОКСЕ😱",
       "topic": "roblox",
       "channel": "Holy Baam",
@@ -18,7 +66,7 @@
       "thumb": "https://img.youtube.com/vi/OgbjrXFkAxk/mqdefault.jpg",
       "published": "2026-12-24T16:00:06+00:00",
       "hype_score": 5,
-      "related_videos": 123,
+      "related_videos": 122,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -42,7 +90,7 @@
       "thumb": "https://img.youtube.com/vi/AsuLjnWDVaE/mqdefault.jpg",
       "published": "2026-12-24T15:00:39+00:00",
       "hype_score": 5,
-      "related_videos": 123,
+      "related_videos": 122,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -66,55 +114,7 @@
       "thumb": "https://img.youtube.com/vi/z03G_iP2X44/mqdefault.jpg",
       "published": "2026-12-24T14:00:36+00:00",
       "hype_score": 5,
-      "related_videos": 123,
-      "channel_count": 10,
-      "has_games": true,
-      "game_count": 5,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "Я стал Деди Баг😱 (опять)",
-      "topic": "roblox",
-      "channel": "Holy Baam",
-      "author": "Holy Baam",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/Qzk5DchltIc",
-      "thumb": "https://img.youtube.com/vi/Qzk5DchltIc/mqdefault.jpg",
-      "published": "2026-12-23T16:00:22+00:00",
-      "hype_score": 5,
-      "related_videos": 123,
-      "channel_count": 10,
-      "has_games": true,
-      "game_count": 5,
-      "niche_free": false
-    },
-    {
-      "source": "rss",
-      "kind": "Video",
-      "title": "Супер Кот Перепутал Меня с Леди Баг😱",
-      "topic": "roblox",
-      "channel": "Holy Baam",
-      "author": "Holy Baam",
-      "views": 0,
-      "views_str": "?",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 0,
-      "grade": "📡",
-      "url": "https://youtu.be/jzNXsJrOVh8",
-      "thumb": "https://img.youtube.com/vi/jzNXsJrOVh8/mqdefault.jpg",
-      "published": "2026-12-23T15:00:26+00:00",
-      "hype_score": 5,
-      "related_videos": 123,
+      "related_videos": 122,
       "channel_count": 10,
       "has_games": true,
       "game_count": 5,
@@ -385,79 +385,10 @@
       "niche_free": false
     }
   ],
-  "google_trends": [
-    {
-      "source": "google_trends",
-      "kind": "Trend",
-      "title": "bowl game",
-      "topic": "bowl game",
-      "channel": "Google Trends US",
-      "author": "Google Trends",
-      "views": 2000,
-      "views_str": "2000+",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 2000,
-      "grade": "🔥",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "thumb": "",
-      "published": "сейчас",
-      "hype_score": 7,
-      "related_videos": 0,
-      "channel_count": 0,
-      "has_games": false,
-      "game_count": 0,
-      "niche_free": false,
-      "is_gaming": true
-    },
-    {
-      "source": "google_trends",
-      "kind": "Trend",
-      "title": "nintendo",
-      "topic": "nintendo",
-      "channel": "Google Trends US",
-      "author": "Google Trends",
-      "views": 1000,
-      "views_str": "1000+",
-      "subs": 0,
-      "subs_str": "",
-      "age_days": 1,
-      "vpd": 1000,
-      "grade": "🔥",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "thumb": "",
-      "published": "сейчас",
-      "hype_score": 7,
-      "related_videos": 0,
-      "channel_count": 0,
-      "has_games": false,
-      "game_count": 0,
-      "niche_free": false,
-      "is_gaming": true
-    }
-  ],
+  "google_trends": [],
   "hype_validated": [],
   "tiktok": [],
   "tg_signals": [
-    {
-      "source": "tg_signal",
-      "tg_channel": "memolodjiya",
-      "tg_post_url": "https://t.me/memolodjiya/2701",
-      "tg_text": "🦠В ТикТок вирусится мем: «Имя человека паука…»❓Видели такое? 👍-Да👎-Нет",
-      "topic": "Имя человека паука…",
-      "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
-    },
-    {
-      "source": "tg_signal",
-      "tg_channel": "memolodjiya",
-      "tg_post_url": "https://t.me/memolodjiya/2703",
-      "tg_text": "В ТикТок вирусится мем:«Друзьяшки улыбашки»❓Видели этот мем? 👍-Да👎-НН 👍61👎51🔥4❤1 881 views11:10",
-      "topic": "Друзьяшки улыбашки",
-      "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
-    },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
@@ -465,16 +396,16 @@
       "tg_text": "🎟️ В TikTok СНОВА набирает популярность мем: «Я пи&#33;» 🍫 За основу берут сцену, из фильма «Чарли и Шоколадная фабрика»в которой дедушка главного героя находит в шоколадке золотой билет на фабрику и радостно выкрикивает эту фразу.📱 Мем используют в двух основных вариантах: когда хотят что-то дополн",
       "topic": "Я пи&#33;",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2712",
-      "tg_text": "🦠В ТикТок форсят мем:«Как победить Скибиди террориста»❓Видели такое? 👍-Да👎-Нет 👎52👍38😱1 688 views09:15",
+      "tg_text": "🦠В ТикТок форсят мем:«Как победить Скибиди террориста»❓Видели такое? 👍-Да👎-Нет 👎55👍41😱1 766 views09:15",
       "topic": "Как победить Скибиди террориста",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
@@ -483,25 +414,25 @@
       "tg_text": "🦠В ТикТок форсится очередной мем с Литвиным: «ЫЫЫ»❓Видели такое? 👍-ДО👎НН",
       "topic": "с Литвиным",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2715",
-      "tg_text": "🦠Ещё в ТикТок набирает популярность мем: «Есть план»❓Вам уже попадался этот мем?👍-Да👎-Нет 👎37👍10❤2 690 views12:15",
+      "tg_text": "🦠Ещё в ТикТок набирает популярность мем: «Есть план»❓Вам уже попадался этот мем?👍-Да👎-Нет 👎43👍12❤2 785 views12:15",
       "topic": "Есть план",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2716",
-      "tg_text": "🎄В ТикТок сново вирусится Злой Амогус на этот раз в Новогоднем формате❓Видели такое? 👍-Да👎-Нет 👎50👍11❤2 680 views13:20",
+      "tg_text": "🎄В ТикТок сново вирусится Злой Амогус на этот раз в Новогоднем формате❓Видели такое? 👍-Да👎-Нет 👎56👍13❤2🔥1 797 views13:20",
       "topic": "Злой Амогус на этот раз в Новогоднем фор",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
@@ -510,7 +441,7 @@
       "tg_text": "🎙️ Интересный факт о знакомых мемах&#33;❓Знаете, что объединяет мемы «Привет, друзья, зовусь я гений», «Ремонт Зуса» и «Новое гениальное изобретение»? Все эти фразы озвучил один актёр — Диомид Виноградов&#33;🎤Именно его голосом говорят Гений Евгеньевич из «Фиксиков», Зус из «Гравити Фолз», а также М",
       "topic": "Привет, друзья, зовусь я гений",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
@@ -519,16 +450,52 @@
       "tg_text": "🌇В ТикТок набирает популярность мем&#092;тренд:«В этом городе денег нет»❓Видели такое? 👍-До👎-НН",
       "topic": "В этом городе денег нет",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memolodjiya",
       "tg_post_url": "https://t.me/memolodjiya/2720",
-      "tg_text": "💰В ТикТок форсят мем:«Я богат» ❓Видели такое? 👍-Да👎-Нет 👍5👎4 62 views08:24",
+      "tg_text": "💰В ТикТок форсят мем:«Я богат» ❓Видели такое? 👍-Да👎-Нет 👍31👎30❤1 579 views08:24",
       "topic": "Я богат",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2721",
+      "tg_text": "🚽 В интернете снова набирает популярность сериал «Skibidi Toilet»&#33;🔥 Пользователи активно обсуждают новые события, сравнивают персонажей по силе и создают различные эдиты. 💁‍♂️Также набирают популярность ролики, в которых показывают, как могли бы выглядеть персонажи, если бы они не погибли и полу",
+      "topic": "Skibidi Toilet",
+      "youtube_videos": [],
+      "detected_at": "2026-12-25 07:26"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2723",
+      "tg_text": "🦠В ТикТок форсят мем: «какой д0лб@еб тебе права выдал?&#33;»❓Видели такое? 👍-До👎-НН 👍53👎17❤2 514 views10:33",
+      "topic": "какой д0лб@еб тебе права выдал?&#33;",
+      "youtube_videos": [],
+      "detected_at": "2026-12-25 07:26"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2725",
+      "tg_text": "💁‍♂️Ещё форсят мем:«Кажется я всё таки жил не зря»❓Попадались уже такие мемы?👍-До👎-Нит 👍38👎14❤1 360 views13:35",
+      "topic": "Кажется я всё таки жил не зря",
+      "youtube_videos": [],
+      "detected_at": "2026-12-25 07:26"
+    },
+    {
+      "source": "tg_signal",
+      "tg_channel": "memolodjiya",
+      "tg_post_url": "https://t.me/memolodjiya/2726",
+      "tg_text": "🦠Ещё форсят мем: «Я тебя породил, я тебя и убью»❓Встречали этот мем?👍-Дооо👎-НН 👎27👍14 230 views14:35",
+      "topic": "Я тебя породил, я тебя и убью",
+      "youtube_videos": [],
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
@@ -537,7 +504,7 @@
       "tg_text": "Позитива явно не хватает в последнее время. Возможно, именно поэтому прямо сейчас залетает мем со снежным барсом, который трогает тебя лапкой. Всем смотреть на милотуhttps://memepedia.world/snezhnyj-bars-trogaet-lapkoj/ ❤34😁10👍8😢3 4.32K views09:35",
       "topic": "со снежным барсом",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
@@ -546,34 +513,34 @@
       "tg_text": "&gt;мем с Кодзимой новый&gt;но фотография старая https://memepedia.world/kodzima-dumaet/ 👍20❤3😱3 5.05K views07:57",
       "topic": "с Кодзимой новый",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.53K views06:31",
+      "tg_text": "Роберт Паттинсон теперь Джеймс Бонд. В интернете шутят, что актер собирает культовые франшизы и является королем трудоголиков. Не забыли про &quot;Сумерки&quot; и мем со спортивным костюмомhttps://memepedia.world/eto-kozha-shpiona-bella-robert-pattinson-novyj-dzhejms-bond/ 😁66❤7👍3 4.54K views06:31",
       "topic": "со спортивным костюмомhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁55❤16👍6😱3🤬3 4.91K views14:26",
+      "tg_text": "Милый мем про банан пришел, чтобы развеять печаль и украсить первые дни зимы. Тупая фрукта не такая уж и тупая на самом делеhttps://memepedia.world/tupaya-frukta/ 😁55❤16👍6😱3🤬3 4.94K views14:26",
       "topic": "про банан пришел",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
       "tg_channel": "memepedia_ru",
       "tg_post_url": "https://t.me/memepedia_ru",
-      "tg_text": "Год почти закончился, а значит пора подводить итоги. Представляем двадцатку самых смешных, важных и заметных мемов по мнению нашей редакции. Голосуйте в конце статьи и выбирайте главный мем 2026 годаhttps://memepedia.world/glavnye-memy-2026-goda/ 👍15😁14❤6😱2😢1 1.67K views09:02",
+      "tg_text": "Год почти закончился, а значит пора подводить итоги. Представляем двадцатку самых смешных, важных и заметных мемов по мнению нашей редакции. Голосуйте в конце статьи и выбирайте главный мем 2026 годаhttps://memepedia.world/glavnye-memy-2026-goda/ 👍15😁14❤6😱2😢1 1.71K views09:02",
       "topic": "2026 годаhttps",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     },
     {
       "source": "tg_signal",
@@ -582,7 +549,7 @@
       "tg_text": "Дочь актера Робина Уилльямса написала в сторис эмоциональную реакцию на AI-слоп, прекрасно описав ~98% того, что я вижу, особенно за последнюю неделю.Пожалуйста, перестаньте присылать мне AI-видео с папой.Не надо думать, что я хочу это видеть или что «пойму» — нет, не хочу и не пойму. Если вы просто",
       "topic": "ну вроде похоже, пойдёт",
       "youtube_videos": [],
-      "detected_at": "2026-12-25 00:28"
+      "detected_at": "2026-12-25 07:26"
     }
   ]
 }
