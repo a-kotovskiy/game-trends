@@ -298,5 +298,30 @@
     "owners_per_day": 588,
     "peak_ccu": 242,
     "short_description": ""
+  },
+  {
+    "id": 5583410,
+    "name": "The Longest Sword",
+    "developer": "LeToaster Games",
+    "genre": "",
+    "release_date": "Nov 26, 2026",
+    "days": 30,
+    "ccu": 13,
+    "avg_2weeks": 230,
+    "avg_forever": 230,
+    "owners": "0 .. 20,000",
+    "owners_mid": 10000,
+    "positive": 24,
+    "negative": 4,
+    "review_score": 86,
+    "price": "4.99",
+    "header_image": "https://steamcdn-a.akamaihd.net/steam/apps/5583410/header.jpg",
+    "screenshots": [],
+    "tags": [],
+    "url": "https://store.steampowered.com/app/5583410",
+    "grade": "📈",
+    "owners_per_day": 333,
+    "peak_ccu": 230,
+    "short_description": ""
   }
 ]
